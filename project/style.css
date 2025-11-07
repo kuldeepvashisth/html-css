@@ -1,0 +1,39 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+.continer{
+    width:100vw;
+    height:100vh;  
+}
+.navbar{
+    width:100%;
+    display:flex;
+ justify-content: space-between;
+    align-items: center;
+    padding:5px;
+    background: #401111;
+}
+.leftnav{
+    display: flex;
+    gap:8px;
+}
+.leftnav img:nth-child(1){
+    width:30px;
+}
+.centernav{
+    display: flex;
+    width:50%;
+    justify-content:center;
+    & input{
+        width:40%;
+        border-radius:20px;
+    }
+    padding:3px;
+}
+.centernav img{
+        background-color:rgb(18, 18, 4));
+        border:solid;
+        border-radius:3px;
+    }
