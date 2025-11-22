@@ -24,7 +24,7 @@
 }
 .centernav{
     display: flex;
-    width:50%;
+    width:90%;
     justify-content:center;
     & input{
         width:40%;
@@ -36,3 +36,10 @@
     display:flex;
     gap: 5px;
 }
+.rightnav .create{
+    padding:9px;
+      width:70px;
+      border: 23px solid white;
+      background-color: antiquewhite;
+      
+    }
